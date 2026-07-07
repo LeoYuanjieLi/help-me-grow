@@ -53,6 +53,22 @@ skills/help-me-grow/scripts/collect_daily_chats.py
 
 This repo is structured as a Codex plugin with a bundled skill and command file. In the current local Codex CLI build tested during development, plugin/global slash commands were not indexed by the TUI, so `@Help-Me-Grow` or natural-language invocation may be more reliable than `/helpmegrow`.
 
+## Install From GitHub
+
+After this repo is pushed to GitHub, add its marketplace to Codex:
+
+```bash
+codex plugin marketplace add LeoYuanjieLi/help-me-grow --ref main
+```
+
+Then open the plugin browser:
+
+```text
+/plugins
+```
+
+Find `Help Me Grow` in the `help-me-grow-marketplace` source and install it.
+
 ## Development
 
 Smoke test the collector without writing to Documents:

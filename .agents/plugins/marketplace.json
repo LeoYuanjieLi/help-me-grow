@@ -1,0 +1,20 @@
+{
+  "name": "help-me-grow-marketplace",
+  "plugins": [
+    {
+      "name": "help-me-grow",
+      "source": {
+        "source": "local",
+        "path": "."
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "interface": {
+        "displayName": "Help Me Grow"
+      }
+    }
+  ]
+}
