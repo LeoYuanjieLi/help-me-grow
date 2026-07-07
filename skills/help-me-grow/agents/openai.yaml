@@ -1,0 +1,7 @@
+interface:
+  display_name: "Help Me Grow"
+  short_description: "Summarize daily AI chat learnings."
+  default_prompt: "/helpmegrow"
+
+policy:
+  allow_implicit_invocation: true

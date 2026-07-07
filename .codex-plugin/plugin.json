@@ -1,0 +1,21 @@
+{
+  "name": "help-me-grow",
+  "version": "0.1.0+codex.20260707213902",
+  "description": "Daily growth reports from Claude and Codex chats",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Help Me Grow",
+    "shortDescription": "Summarize daily AI chat learnings.",
+    "longDescription": "Help Me Grow adds the /helpmegrow command and a reusable skill for collecting today's local Claude and Codex conversations, then turning them into a markdown report of learnings, action items, growth notes, and next practice.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": "/helpmegrow"
+  }
+}
